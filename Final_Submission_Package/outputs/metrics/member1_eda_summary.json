@@ -1,0 +1,141 @@
+{
+  "n_raw_clean_sav": 1556,
+  "n_features": 13,
+  "epv_train": 10.55,
+  "feature_cols": [
+    "Sex_male",
+    "Age",
+    "Living_together",
+    "Times_in_love",
+    "How_long_in_love",
+    "PLS30",
+    "Time_thinking_1",
+    "TLSCommitment",
+    "Frequency_of_sex",
+    "HCL_Active_F1",
+    "HCL_Irritable_F2",
+    "HCL_Active_Ratio",
+    "HCL_1_10_2"
+  ],
+  "funnel": {
+    "full_survey": 1556,
+    "months_le_23": 838,
+    "pls_gt_130": 813,
+    "binary_sex": 812,
+    "final_complete": 810
+  },
+  "target": {
+    "positive_count": 196,
+    "negative_count": 614,
+    "positive_rate_pct": 24.2,
+    "negative_rate_pct": 75.8
+  },
+  "feature_stats": {
+    "Sex_male": {
+      "mean": 0.522,
+      "std": 0.5,
+      "median": 1.0,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "Age": {
+      "mean": 22.164,
+      "std": 1.86,
+      "median": 22.0,
+      "min": 18.0,
+      "max": 25.0
+    },
+    "Living_together": {
+      "mean": 0.1,
+      "std": 0.3,
+      "median": 0.0,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "Times_in_love": {
+      "mean": 2.488,
+      "std": 1.467,
+      "median": 2.0,
+      "min": 1.0,
+      "max": 10.0
+    },
+    "How_long_in_love": {
+      "mean": 8.112,
+      "std": 5.956,
+      "median": 7.0,
+      "min": 0.0,
+      "max": 23.0
+    },
+    "PLS30": {
+      "mean": 209.742,
+      "std": 31.234,
+      "median": 213.0,
+      "min": 131.0,
+      "max": 270.0
+    },
+    "Time_thinking_1": {
+      "mean": 49.079,
+      "std": 22.567,
+      "median": 49.0,
+      "min": 2.0,
+      "max": 100.0
+    },
+    "TLSCommitment": {
+      "mean": 36.57,
+      "std": 6.838,
+      "median": 38.0,
+      "min": 10.0,
+      "max": 45.0
+    },
+    "Frequency_of_sex": {
+      "mean": 3.2,
+      "std": 2.867,
+      "median": 3.0,
+      "min": 0.0,
+      "max": 20.0
+    },
+    "HCL_Active_F1": {
+      "mean": 11.575,
+      "std": 3.773,
+      "median": 12.0,
+      "min": 0.0,
+      "max": 18.0
+    },
+    "HCL_Irritable_F2": {
+      "mean": 4.536,
+      "std": 2.104,
+      "median": 4.0,
+      "min": 0.0,
+      "max": 13.0
+    },
+    "HCL_Active_Ratio": {
+      "mean": 0.667,
+      "std": 0.121,
+      "median": 0.684,
+      "min": 0.0,
+      "max": 0.933
+    },
+    "HCL_1_10_2": {
+      "mean": 0.756,
+      "std": 0.43,
+      "median": 1.0,
+      "min": 0.0,
+      "max": 1.0
+    }
+  },
+  "target_correlations": {
+    "HCL_1_10_2": 0.1939,
+    "HCL_Active_F1": 0.1401,
+    "Frequency_of_sex": 0.1175,
+    "HCL_Irritable_F2": 0.1138,
+    "PLS30": 0.1013,
+    "Times_in_love": 0.048,
+    "How_long_in_love": -0.0441,
+    "Time_thinking_1": 0.0429,
+    "HCL_Active_Ratio": 0.0215,
+    "Age": 0.0214,
+    "Living_together": -0.0154,
+    "TLSCommitment": -0.013,
+    "Sex_male": -0.0021
+  }
+}
